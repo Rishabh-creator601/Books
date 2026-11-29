@@ -18,15 +18,18 @@
 (*a small collection of links shared by [Marian](https://github.com/MarianSlassi) covering ML, DL, DevOps, and LLM tools.)
 <hr /> 
 
-## Roadmap for AIML (Beginners)
-**If you prefer everything in a proper blog format, I’ve written detailed guides that cover:**
+<style> .roadmap-hl { background: linear-gradient(transparent 55%, #fde047 55%); font-weight: 700; padding: 0 4px; } .roadmap-title { color: #0ea5e9; border-bottom: 3px solid #a78bfa; padding-bottom: 6px; } .roadmap-box { background: #f0f9ff; border-left: 4px solid #0ea5e9; border-radius: 8px; padding: 4px 16px; margin: 12px 0; } .roadmap-box li { margin: 6px 0; } .roadmap-part { display: inline-block; background: #a78bfa; color: #fff; font-size: 0.8rem; font-weight: 700; padding: 1px 8px; border-radius: 6px; } .roadmap-link a { color: #0369a1; font-weight: 600; } .roadmap-link a:hover { background: #fde047; color: #111; } </style>
+<span class="roadmap-title">Roadmap for AIML (Beginners)</span>
 
-- where to start ?
-- what exact topics to focus on ?
-- and how to progress in the right order
+<span class="roadmap-hl">If you prefer everything in a proper blog format, I've written detailed guides that cover:</span>
 
-Roadmap guide (Part 1): Roadmap : [AIML | Medium](https://medium.com/@rashesh369/roadmap-that-made-me-expert-in-aiml-in-just-4-months-c87bd191ead9) <br />
-Detailed topics breakdown (Part 2): Roadmap 2 : [AIML | medium](https://medium.com/h7w/a-practical-ai-ml-roadmap-that-took-me-from-beginner-to-professional-in-30-days-1c48ce8ebeca)
+<div class="roadmap-box">
+where to start ?
+what exact topics to focus on ?
+and how to progress in the right order
+</div>
+
+<span class="roadmap-part">Part 1</span> Roadmap guide: <span class="roadmap-link">Roadmap : AIML | Medium</span> <br /> <span class="roadmap-part">Part 2</span> Detailed topics breakdown: <span class="roadmap-link">Roadmap 2 : AIML | medium</span>
 
 
 
