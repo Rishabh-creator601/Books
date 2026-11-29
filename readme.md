@@ -6,19 +6,8 @@
 ![alt text](./__assets/book_banner.png)
 
 
-**Before We Dive In, Here Are Some Cool Sites You Should Visit at Least Once**
 
-1. [Goal Kicker](https://goalkicker.com/)
-2. [RoadMap.sh](https://roadmap.sh/)
-3. [MlCourse.ai](https://mlcourse.ai/book/index.html) - classic ml
-4. [dl2.ai](https://d2l.ai/) - Main DL concepts with clear explanation and practical implementation
-5. [Devops for DataScience](https://do4ds.com/)
-6. [for LLMS Enthusiasts](https://comfyai.app/about)
-
-(*a small collection of links shared by [Marian](https://github.com/MarianSlassi) covering ML, DL, DevOps, and LLM tools.)
-<hr /> 
-
-this is in markdown so use css and highlight it ## Roadmap for AIML (Beginners)
+## Roadmap for AIML (Beginners)
 **If you prefer everything in a proper blog format, I’ve written detailed guides that cover:**
 
 where to start ?
@@ -36,6 +25,16 @@ Detailed topics breakdown (Part 2): Roadmap 2 : [AIML | medium](https://medium.c
 | :----: | :---------------------------------------------- |
 |   🌟   | **Highly recommended / Must-read**              |
 
+
+
+### Here Are Some Cool Sites You Should Visit at Least Once**
+
+1. [Goal Kicker](https://goalkicker.com/)
+2. [RoadMap.sh](https://roadmap.sh/)
+3. [MlCourse.ai](https://mlcourse.ai/book/index.html) - classic ml
+4. [dl2.ai](https://d2l.ai/) - Main DL concepts with clear explanation and practical implementation
+5. [Devops for DataScience](https://do4ds.com/)
+6. [for LLMS Enthusiasts](https://comfyai.app/about)
 
  
 
